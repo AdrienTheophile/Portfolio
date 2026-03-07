@@ -5,6 +5,7 @@ export interface Projet {
   images: string[];
   skills: string[];
   difficulties: string;
+  competences: number[];
 }
 
 export interface ProjetCard {

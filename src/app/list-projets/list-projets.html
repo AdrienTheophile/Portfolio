@@ -4,9 +4,58 @@
 
   <div class="row g-4 justify-content-center">
 
-    <div class="col-md-6 col-lg-4" *ngFor="let p of cards_pn">
-      <app-projet-card [data]="p" class="d-block h-100 competence-card-wrapper"></app-projet-card>
-    </div>
+    @for (p of cards_pn; track p.id) {
+      <div class="col-md-6 col-lg-4">
+        <app-projet-card [data]="p" class="d-block h-100 competence-card-wrapper"></app-projet-card>
+      </div>
+    }
 
   </div>
 </div>
+
+<!-- Section Mes Projets -->
+<div class="container pb-5 pt-3">
+
+  <h2 class="text-center fw-bold section-title mb-5">Mes Projets</h2>
+
+  <div class="row g-4 justify-content-center">
+
+    @for (projet of projets; track projet.id) {
+      <div class="col-md-6 col-lg-4">
+        <div class="projet-card h-100">
+
+          <div class="projet-card-header">
+            <span class="projet-number">#{{ projet.id - 6 }}</span>
+            <h3 class="projet-card-title">{{ projet.title }}</h3>
+          </div>
+
+          <p class="projet-card-description">{{ projet.description }}</p>
+
+          <div class="projet-card-footer">
+
+            <div class="competences-badges">
+              @for (compId of projet.competences; track compId) {
+                <span
+                  class="competence-badge"
+                  [ngClass]="'badge-' + getCompetenceColor(compId)">
+                  {{ getCompetenceName(compId) }}
+                </span>
+              }
+            </div>
+
+            <a class="btn-voir-projet" [routerLink]="['/projet', projet.id]">
+              Voir le projet
+              <span class="btn-arrow">→</span>
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    } @empty {
+      <p class="text-center">Aucun projet à afficher.</p>
+    }
+
+  </div>
+</div>
+

@@ -14,7 +14,8 @@
       "AC21.03 : Adopter de bonnes pratiques de conception",
       "AC21.04 : Vérifier et valider la qualité par les tests"
     ],
-    "difficulties": "La principale difficulté a été d'intégrer toutes les fonctionnalités demandées (filtres, panier, promo) sans compromettre la fluidité de la navigation, tout en respectant strictement le cahier des charges du client."
+    "difficulties": "La principale difficulté a été d'intégrer toutes les fonctionnalités demandées (filtres, panier, promo) sans compromettre la fluidité de la navigation, tout en respectant strictement le cahier des charges du client.",
+    "competences": [1]
   },
   {
     "id": 2,
@@ -31,7 +32,8 @@
       "AC22.03 : Sécurisation des données et du code",
       "AC22.04 : Évaluer l'impact environnemental des solutions"
     ],
-    "difficulties": "Comprendre et implémenter des structures de données complexes tout en assurant la sécurisation du code et l'optimisation des temps d'exécution."
+    "difficulties": "Comprendre et implémenter des structures de données complexes tout en assurant la sécurisation du code et l'optimisation des temps d'exécution.",
+    "competences": [2]
   },
   {
     "id": 3,
@@ -45,7 +47,8 @@
       "AC23.02 : Utiliser des serveurs et services réseaux virtualisés",
       "AC23.03 : Sécuriser les services et données d'un système"
     ],
-    "difficulties": "La complexité résidait dans le routage correct entre les différents bâtiments et sous-réseaux pour garantir qu'aucune machine ne soit isolée, tout en maintenant une configuration cohérente sur l'ensemble du parc."
+    "difficulties": "La complexité résidait dans le routage correct entre les différents bâtiments et sous-réseaux pour garantir qu'aucune machine ne soit isolée, tout en maintenant une configuration cohérente sur l'ensemble du parc.",
+    "competences": [3]
   },
   {
     "id": 4,
@@ -61,7 +64,8 @@
       "AC24.03 : Restitution de données via programmation",
       "AC24.04 : Manipuler des données hétérogènes"
     ],
-    "difficulties": "Le défi majeur était de garantir l'intégrité et la sécurité des données personnelles (RGPD) tout en permettant des interactions fluides et rapides avec l'application web."
+    "difficulties": "Le défi majeur était de garantir l'intégrité et la sécurité des données personnelles (RGPD) tout en permettant des interactions fluides et rapides avec l'application web.",
+    "competences": [4]
   },
   {
     "id": 5,
@@ -72,7 +76,8 @@
       "Répartition des tâches et rôles (Scrum Master, Product Owner)"
     ],
     "skills": ["AC25.01 : Gérer un projet informatique", "AC25.02 : Organiser le travail d'équipe"],
-    "difficulties": "Coordonner les différentes parties du projet (IoT et Web) et maintenir la motivation et la cadence de l'équipe sur la durée malgré les imprévus techniques."
+    "difficulties": "Coordonner les différentes parties du projet (IoT et Web) et maintenir la motivation et la cadence de l'équipe sur la durée malgré les imprévus techniques.",
+    "competences": [5]
   },
   {
     "id": 6,
@@ -88,6 +93,65 @@
       "AC26.03 : Mobiliser les compétences interpersonnelles",
       "AC26.04 : Rendre compte de son activité professionnelle"
     ],
-    "difficulties": "Trouver le bon équilibre entre travail individuel et collectif, et assurer une communication transparente pour que chaque membre de l'équipe ait le même niveau d'information."
+    "difficulties": "Trouver le bon équilibre entre travail individuel et collectif, et assurer une communication transparente pour que chaque membre de l'équipe ait le même niveau d'information.",
+    "competences": [6]
+  },
+  {
+    "id": 7,
+    "title": "Site Symfony – Gestion de Scolarité",
+    "description": "Développement d'une application web complète de gestion de scolarité avec le framework Symfony. Ce projet couvre la création d'une interface d'administration pour gérer les étudiants, les cours, les notes et les emplois du temps, avec une base de données relationnelle robuste et une architecture MVC structurée.",
+    "images": [],
+    "skills": [
+      "Développement web full-stack avec Symfony",
+      "Conception et gestion de base de données relationnelle",
+      "Architecture MVC et bonnes pratiques de développement",
+      "Gestion de projet et livrables"
+    ],
+    "difficulties": "À compléter ultérieurement.",
+    "competences": [1, 4]
+  },
+  {
+    "id": 8,
+    "title": "SAE S3 – Site PHP E-commerce",
+    "description": "Conception et développement d'un site e-commerce complet en PHP dans le cadre de la SAE du semestre 3. Ce projet d'envergure mobilise l'ensemble des compétences du programme : développement front-end et back-end, optimisation des performances, administration serveur, gestion de base de données, conduite de projet agile et travail collaboratif en équipe.",
+    "images": [],
+    "skills": [
+      "Développement PHP front-end et back-end",
+      "Optimisation des performances et requêtes SQL",
+      "Administration serveur et déploiement",
+      "Gestion de base de données e-commerce",
+      "Méthodologie agile et travail en équipe"
+    ],
+    "difficulties": "À compléter ultérieurement.",
+    "competences": [1, 2, 3, 4, 5, 6]
+  },
+  {
+    "id": 9,
+    "title": "Projet Tower Defense",
+    "description": "Développement d'un jeu de type Tower Defense impliquant la conception d'une base de données pour la persistance des données de jeu, l'optimisation des algorithmes de pathfinding et de gestion des vagues d'ennemis, ainsi que la réalisation complète du moteur de jeu et de l'interface utilisateur.",
+    "images": [],
+    "skills": [
+      "Conception et optimisation de base de données de jeu",
+      "Algorithmes de pathfinding et optimisation",
+      "Développement d'un moteur de jeu",
+      "Architecture logicielle et design patterns"
+    ],
+    "difficulties": "À compléter ultérieurement.",
+    "competences": [1, 2, 4]
+  },
+  {
+    "id": 10,
+    "title": "SAE S5 – Fonctionnalité WordPress : Ajout d'articles multi-types",
+    "description": "Ajout d'une fonctionnalité complète à un site WordPress permettant la création et la gestion d'articles de différents types (texte, galerie, vidéo, etc.). Ce projet de la SAE du semestre 5 couvre l'ensemble du cycle de développement : analyse des besoins, conception, développement de plugins custom, tests et déploiement, le tout dans un contexte de travail collaboratif.",
+    "images": [],
+    "skills": [
+      "Développement de plugins WordPress sur mesure",
+      "Gestion de types de contenu personnalisés (CPT)",
+      "Intégration front-end et back-end WordPress",
+      "Tests fonctionnels et déploiement",
+      "Conduite de projet et collaboration"
+    ],
+    "difficulties": "À compléter ultérieurement.",
+    "competences": [1, 2, 3, 4, 5, 6]
   }
 ]

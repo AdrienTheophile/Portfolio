@@ -33,28 +33,9 @@
   margin-bottom: 0;
 }
 
-.btn-project {
-  display: inline-block;
-  background: white;
-  color: #333;
-  padding: 0.8rem 2rem;
-  border-radius: 50px;
-  font-weight: 700;
-  text-decoration: none;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-  transition: all 0.3s ease;
-  cursor: pointer;
-  border: 2px solid white;
-}
-
 .bg-primary,
 .bg-bleu {
   background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-}
-
-.bg-primary .btn-project,
-.bg-bleu .btn-project {
-  color: #00f2fe;
 }
 
 .bg-danger,
@@ -62,19 +43,9 @@
   background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
 }
 
-.bg-danger .btn-project,
-.bg-rouge .btn-project {
-  color: #ff6b6b;
-}
-
 .bg-success,
 .bg-vert {
   background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
-}
-
-.bg-success .btn-project,
-.bg-vert .btn-project {
-  color: #2dbd6e;
 }
 
 .bg-warning,
@@ -82,27 +53,12 @@
   background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
 }
 
-.bg-warning .btn-project,
-.bg-jaune .btn-project {
-  color: #fa709a;
-}
-
 .bg-info,
 .bg-cyan {
   background: linear-gradient(135deg, #48c6ef 0%, #6f86d6 100%);
 }
 
-.bg-info .btn-project,
-.bg-cyan .btn-project {
-  color: #6f86d6;
-}
-
 .bg-secondary,
 .bg-gris {
   background: linear-gradient(135deg, #5f72bd 0%, #9b23ea 100%);
-}
-
-.bg-secondary .btn-project,
-.bg-gris .btn-project {
-  color: #5f72bd;
 }
