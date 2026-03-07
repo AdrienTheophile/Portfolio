@@ -1,68 +1,107 @@
-<div class="container py-5" *ngIf="projet">
+@if (projet) {
+<div class="container py-5 mt-4">
 
-  <div class="row align-items-center g-5">
-
-    <div class="col-lg-6 d-flex flex-column justify-content-center">
-
-      <div class="mb-3">
-        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">
-          Projet #0{{ projet.id }}
-        </span>
-      </div>
-
-      <h1 class="display-4 fw-bold text-dark mb-4">{{ projet.title }}</h1>
-
-      <p class="lead text-secondary mb-4" style="font-size: 1.15rem; line-height: 1.7;">
-        {{ projet.description }}
-      </p>
-
-      <div class="mb-4">
-        <h6 class="text-uppercase text-muted fw-bold small ls-1 mb-3">Compétences clés</h6>
-        <div class="d-flex flex-wrap gap-2">
-          <span class="badge bg-white text-dark border shadow-sm py-2 px-3" *ngFor="let skill of projet.skills">
-            {{ skill }}
-          </span>
-        </div>
-      </div>
-
-      <div class="alert alert-light border shadow-sm d-flex align-items-start mt-3" role="alert" *ngIf="projet.difficulties">
-        <i class="bi bi-exclamation-triangle-fill text-warning me-3 fs-5"></i>
-        <div>
-          <strong class="text-dark">Point d'attention :</strong><br>
-          <span class="text-muted small">{{ projet.difficulties }}</span>
-        </div>
-      </div>
-
+  <!-- En-tête du projet -->
+  <div class="row justify-content-center mb-4">
+    <div class="col-lg-10 text-center">
+      <h1 class="display-4 fw-bold text-dark mb-3">{{ projet.title }}</h1>
     </div>
-
-    <div class="col-lg-6">
-      <div class="image-wrapper position-relative shadow-lg rounded-4 overflow-hidden">
-
-        <img
-          [src]="projet.images[currentImageIndex]"
-          [alt]="projet.title"
-          class="img-fluid w-100 h-100 object-fit-cover"
-        >
-
-        <div class="carousel-controls" *ngIf="projet.images.length > 1">
-          <button class="btn btn-dark btn-circle shadow" (click)="prevImage()">
-            &#10094;
-          </button>
-          <button class="btn btn-dark btn-circle shadow" (click)="nextImage()">
-            &#10095;
-          </button>
-        </div>
-
-        <div class="carousel-indicators-custom" *ngIf="projet.images.length > 1">
-          <span
-            *ngFor="let img of projet.images; let i = index"
-            class="indicator-dot"
-            [class.active]="i === currentImageIndex">
-          </span>
-        </div>
-
-      </div>
-    </div>
-
   </div>
+
+  <!-- Carrousel Coverflow 3D -->
+  @if (projet.images && projet.images.length > 0) {
+    <div class="coverflow-wrapper mb-5"
+         (mousedown)="onDragStart($event)"
+         (mousemove)="onDragMove($event)"
+         (mouseup)="onDragEnd($event)"
+         (mouseleave)="onDragEnd($event)"
+         (touchstart)="onDragStart($event)"
+         (touchmove)="onDragMove($event)"
+         (touchend)="onDragEnd($event)">
+         
+      @for (img of projet.images; track img; let i = $index) {
+        <div class="coverflow-item"
+             [class.active]="i === currentImageIndex"
+             [class.prev]="i === getPrevIndex() && projet.images.length > 2"
+             [class.next]="i === getNextIndex()"
+             [class.hidden]="i !== currentImageIndex && i !== getNextIndex() && (projet.images.length <= 2 || i !== getPrevIndex())"
+             (click)="openLightbox(i)">
+          <img [src]="img" [alt]="projet.title">
+        </div>
+      }
+      
+      @if (projet.images.length > 1) {
+        <div class="coverflow-controls">
+          @for (img of projet.images; track img; let i = $index) {
+            <div class="dot" [class.active]="i === currentImageIndex" (click)="goToImage(i); $event.stopPropagation()"></div>
+          }
+        </div>
+      }
+
+    </div>
+  }
+
+  <!-- Contenu du projet (Description, Compétences, Difficultés) -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      
+      <div class="content-card shadow-sm rounded-4 p-4 p-md-5 bg-white border">
+        
+        <!-- Description -->
+        <h4 class="fw-bold mb-4 text-primary">À propos du projet</h4>
+        <p class="text-secondary mb-5 projet-description">
+          {{ projet.description }}
+        </p>
+
+        <hr class="mb-5 opacity-25">
+
+        <!-- Compétences & Difficultés -->
+        <div class="row g-5">
+          
+          <div class="col-md-6">
+            <h5 class="fw-bold mb-4 d-flex align-items-center">
+              <span class="icon-circle bg-primary bg-opacity-10 text-primary me-3">
+                ✦
+              </span>
+              Compétences clés
+            </h5>
+            <div class="d-flex flex-wrap gap-2">
+              @for (skill of projet.skills; track skill) {
+                <span class="badge skill-badge border text-dark px-3 py-2 rounded-pill shadow-sm">
+                  {{ skill }}
+                </span>
+              }
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            @if (projet.difficulties) {
+              <h5 class="fw-bold mb-4 d-flex align-items-center">
+                <span class="icon-circle bg-warning bg-opacity-10 text-warning me-3">
+                  !
+                </span>
+                Difficultés & Points d'attention
+              </h5>
+              <div class="alert alert-light border-start border-4 border-warning shadow-sm">
+                <span class="text-muted" style="line-height: 1.6;">{{ projet.difficulties }}</span>
+              </div>
+            }
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
 </div>
+
+  <!-- Lightbox Modal plein écran -->
+  @if (isModalOpen) {
+    <div class="lightbox-modal" (click)="closeLightbox()">
+      <span class="lightbox-close" (click)="closeLightbox()">&times;</span>
+      <img [src]="projet.images[currentImageIndex]" [alt]="projet.title" (click)="$event.stopPropagation()">
+    </div>
+  }
+}

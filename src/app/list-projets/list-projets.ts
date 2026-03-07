@@ -87,6 +87,7 @@ export class ListProjetsComponent implements OnInit {
             id: 7,
             title: 'Mock Project',
             description: 'Mock Description',
+            shortDescription: 'Mock Short Description',
             images: [],
             skills: [],
             difficulties: '',

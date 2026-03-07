@@ -192,39 +192,39 @@
 
 /* Badge colors per competence */
 .badge-primary {
-  background: linear-gradient(135deg, rgba(79, 172, 254, 0.15), rgba(0, 242, 254, 0.15));
-  color: #0072ff;
-  border: 1px solid rgba(79, 172, 254, 0.35);
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  border: none;
 }
 
 .badge-danger {
-  background: linear-gradient(135deg, rgba(255, 107, 107, 0.15), rgba(255, 142, 83, 0.15));
-  color: #e04040;
-  border: 1px solid rgba(255, 107, 107, 0.35);
+  background: linear-gradient(135deg, #ff9a9e 0%, #ff5e62 100%);
+  color: white;
+  border: none;
 }
 
 .badge-success {
-  background: linear-gradient(135deg, rgba(67, 233, 123, 0.15), rgba(56, 249, 215, 0.15));
-  color: #1fa855;
-  border: 1px solid rgba(67, 233, 123, 0.35);
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  color: white;
+  border: none;
 }
 
 .badge-warning {
-  background: linear-gradient(135deg, rgba(246, 211, 101, 0.15), rgba(253, 160, 133, 0.15));
-  color: #d48806;
-  border: 1px solid rgba(246, 211, 101, 0.4);
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  color: white;
+  border: none;
 }
 
 .badge-info {
-  background: linear-gradient(135deg, rgba(48, 207, 208, 0.15), rgba(51, 8, 103, 0.1));
-  color: #1a8a8b;
-  border: 1px solid rgba(48, 207, 208, 0.35);
+  background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+  color: white;
+  border: none;
 }
 
 .badge-secondary {
-  background: linear-gradient(135deg, rgba(134, 143, 150, 0.15), rgba(89, 97, 100, 0.15));
-  color: #555;
-  border: 1px solid rgba(134, 143, 150, 0.35);
+  background: linear-gradient(135deg, #868f96 0%, #596164 100%);
+  color: white;
+  border: none;
 }
 
 /* Bouton Voir le projet */

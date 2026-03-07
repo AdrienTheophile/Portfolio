@@ -1,0 +1,47 @@
+/* =========================================
+   PAGE CV
+   ========================================= */
+
+.section-title {
+  background: linear-gradient(135deg, #0072ff 0%, #00c6ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin-bottom: 2rem;
+}
+
+.cv-container {
+  background: white;
+  min-height: 80vh;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.cv-container:hover {
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15) !important;
+  transform: translateY(-5px);
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, #0072ff 0%, #00c6ff 100%);
+  color: white;
+  text-decoration: none;
+  font-size: 1.15rem;
+  transition: all 0.3s ease-in-out;
+  border: none;
+}
+
+.btn-download:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 114, 255, 0.4) !important;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .btn-download {
+    width: 100%;
+    justify-content: center;
+  }
+}

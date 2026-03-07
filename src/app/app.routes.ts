@@ -5,6 +5,7 @@ import { ListProjetsComponent } from './list-projets/list-projets';
 import { projetResolver } from './projet.resolver';
 import { CompetencesComponent } from './competences/competences';
 import { MoncvComponent } from './moncv/moncv';
+import { ContactComponent } from './contact/contact';
 
 export const routes: Routes = [
   { path: '', component: AccueilComponent },
@@ -12,6 +13,7 @@ export const routes: Routes = [
   { path: 'projets', component: ListProjetsComponent },
   { path: 'competences', component: CompetencesComponent },
   { path: 'cv', component: MoncvComponent },
+  { path: 'contact', component: ContactComponent },
 
   {
     path: 'projet/:id',

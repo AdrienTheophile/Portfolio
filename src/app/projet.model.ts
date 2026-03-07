@@ -2,6 +2,7 @@ export interface Projet {
   id: number;
   title: string;
   description: string;
+  shortDescription?: string;
   images: string[];
   skills: string[];
   difficulties: string;
