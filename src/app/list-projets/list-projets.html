@@ -1,0 +1,12 @@
+<div class="container pb-5 pt-0">
+
+  <h2 class="text-center fw-bold section-title mb-5 mt-0">Compétences du Programme National</h2>
+
+  <div class="row g-4 justify-content-center">
+
+    <div class="col-md-6 col-lg-4" *ngFor="let p of cards_pn">
+      <app-projet-card [data]="p" class="d-block h-100 competence-card-wrapper"></app-projet-card>
+    </div>
+
+  </div>
+</div>

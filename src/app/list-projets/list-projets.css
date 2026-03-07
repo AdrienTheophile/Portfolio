@@ -1,0 +1,99 @@
+.section-title {
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, #0072ff 0%, #00c6ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin-bottom: 3rem;
+}
+
+.competence-card-wrapper {
+  perspective: 1000px;
+}
+
+.card {
+  border: none;
+  border-radius: 20px;
+  color: white;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.card-body {
+  padding: 2.5rem 2rem;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.95;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.btn-light {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 25px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-light:hover {
+  background: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  color: #000;
+}
+
+.bg-primary,
+.bg-bleu {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important;
+}
+
+.bg-danger,
+.bg-rouge {
+  background: linear-gradient(135deg, #ff9a9e 0%, #ff5e62 100%) !important;
+}
+
+.bg-success,
+.bg-vert {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%) !important;
+}
+
+
+.bg-warning,
+.bg-jaune {
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%) !important;
+}
+
+
+.bg-info,
+.bg-cyan {
+  background: linear-gradient(135deg, #30cfd0 0%, #330867 100%) !important;
+}
+
+
+.bg-secondary,
+.bg-gris {
+  background: linear-gradient(135deg, #868f96 0%, #596164 100%) !important;
+}

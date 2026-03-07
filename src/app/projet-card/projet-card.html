@@ -1,0 +1,17 @@
+<div class="card custom-card h-100" [ngClass]="'bg-' + data.couleur">
+
+  <div class="card-body d-flex flex-column text-center align-items-center justify-content-center">
+
+    <h3 class="card-title">{{ data.nom }}</h3>
+
+    <p class="card-text"> {{ data.description }}</p>
+
+    <div class="mt-auto pt-4">
+      <a class="btn-project" [routerLink]="['/projet', data.id]">
+        Voir le Projet
+      </a>
+    </div>
+
+  </div>
+
+</div>

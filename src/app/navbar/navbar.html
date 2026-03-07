@@ -1,0 +1,52 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top py-3">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold text-uppercase ls-1" routerLink="/">
+      Mon<span class="text-primary">Portfolio</span>
+    </a>
+
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav gap-4 align-items-center">
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-uppercase text-dark custom-link" routerLink="/accueil" routerLinkActive="active-link">
+            Accueil
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-uppercase text-dark custom-link" routerLink="/competences" routerLinkActive="active-link">
+            Compétences
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-uppercase text-dark custom-link" routerLink="/projets" routerLinkActive="active-link">
+            Projets
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-uppercase text-dark custom-link" routerLink="/cv" routerLinkActive="active-link">
+            Mon CV
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+    <div class="d-none d-lg-block">
+      <a routerLink="/contact" class="btn btn-primary rounded-pill px-4 fw-bold shadow-sm">
+        Me Contacter
+      </a>
+    </div>
+
+    <div class="d-lg-none mt-3 text-center">
+       <a routerLink="/contact" class="btn btn-primary w-100 rounded-pill">Me Contacter</a>
+    </div>
+
+  </div>
+</nav>

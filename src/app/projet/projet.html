@@ -1,0 +1,68 @@
+<div class="container py-5" *ngIf="projet">
+
+  <div class="row align-items-center g-5">
+
+    <div class="col-lg-6 d-flex flex-column justify-content-center">
+
+      <div class="mb-3">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">
+          Projet #0{{ projet.id }}
+        </span>
+      </div>
+
+      <h1 class="display-4 fw-bold text-dark mb-4">{{ projet.title }}</h1>
+
+      <p class="lead text-secondary mb-4" style="font-size: 1.15rem; line-height: 1.7;">
+        {{ projet.description }}
+      </p>
+
+      <div class="mb-4">
+        <h6 class="text-uppercase text-muted fw-bold small ls-1 mb-3">Compétences clés</h6>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge bg-white text-dark border shadow-sm py-2 px-3" *ngFor="let skill of projet.skills">
+            {{ skill }}
+          </span>
+        </div>
+      </div>
+
+      <div class="alert alert-light border shadow-sm d-flex align-items-start mt-3" role="alert" *ngIf="projet.difficulties">
+        <i class="bi bi-exclamation-triangle-fill text-warning me-3 fs-5"></i>
+        <div>
+          <strong class="text-dark">Point d'attention :</strong><br>
+          <span class="text-muted small">{{ projet.difficulties }}</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="col-lg-6">
+      <div class="image-wrapper position-relative shadow-lg rounded-4 overflow-hidden">
+
+        <img
+          [src]="projet.images[currentImageIndex]"
+          [alt]="projet.title"
+          class="img-fluid w-100 h-100 object-fit-cover"
+        >
+
+        <div class="carousel-controls" *ngIf="projet.images.length > 1">
+          <button class="btn btn-dark btn-circle shadow" (click)="prevImage()">
+            &#10094;
+          </button>
+          <button class="btn btn-dark btn-circle shadow" (click)="nextImage()">
+            &#10095;
+          </button>
+        </div>
+
+        <div class="carousel-indicators-custom" *ngIf="projet.images.length > 1">
+          <span
+            *ngFor="let img of projet.images; let i = index"
+            class="indicator-dot"
+            [class.active]="i === currentImageIndex">
+          </span>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
