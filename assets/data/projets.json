@@ -1,0 +1,235 @@
+[
+  {
+    "id": 1,
+    "title": "Réaliser : Site E-commerce Lutin & Co",
+    "description": "Ce projet consistait à concevoir une solution complète de e-commerce pour 'Lutin & Co', une entreprise fictive de vente de jouets et jeux. Le sujet central était de répondre à un besoin client précis : permettre la vente en ligne de produits destinés aux enfants de 12 ans et plus, comme des jeux de société ou des équipements sportifs. Au-delà du code, le projet simulait une commande réelle nécessitant la gestion d'un catalogue produit, le filtrage dynamique des articles par prix, la gestion d'un panier d'achat et l'application de promotions, le tout intégré dans une interface ergonomique et fonctionnelle.",
+    "images": [
+      "Maquettes du site web (Lutin & Co)",
+      "Interface panier et récapitulatif de commande",
+      "Page de filtrage des produits"
+    ],
+    "skills": [
+      "AC21.01 : Élaborer et implémenter les spécifications",
+      "AC21.02 : Appliquer des principes d'accessibilité et d'ergonomie",
+      "AC21.03 : Adopter de bonnes pratiques de conception",
+      "AC21.04 : Vérifier et valider la qualité par les tests"
+    ],
+    "difficulties": "La principale difficulté a été d'intégrer toutes les fonctionnalités demandées (filtres, panier, promo) sans compromettre la fluidité de la navigation, tout en respectant strictement le cahier des charges du client.",
+    "competences": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Optimiser : Analyse comparative d'algorithmes",
+    "description": "Dans le cadre d'une étude sur l'efficacité logicielle (S1.02 / R3.02), ce projet portait sur la problématique du traitement de grands volumes de données. Le sujet ne se limitait pas à écrire du code, mais à mener une véritable démarche scientifique : comparer différentes stratégies de tri (tri par dichotomie, tri fusion, tri rapide) pour déterminer laquelle est la plus performante selon les situations. Il fallait implémenter ces algorithmes complexes, puis concevoir des batteries de tests rigoureux pour mesurer précisément le temps d'exécution et la consommation de ressources, afin de justifier objectivement le choix d'une solution technique.",
+    "images": [
+      "Code Java : Algorithme de tri dichotomique",
+      "Code Java : Classe MyGrider et gestion de collections",
+      "Résultats des tests unitaires et de performance"
+    ],
+    "skills": [
+      "AC22.01 : Choisir des structures de données complexes",
+      "AC22.02 : Utiliser des techniques algorithmiques adaptées",
+      "AC22.03 : Sécurisation des données et du code",
+      "AC22.04 : Évaluer l'impact environnemental des solutions"
+    ],
+    "difficulties": "Comprendre et implémenter des structures de données complexes tout en assurant la sécurisation du code et l'optimisation des temps d'exécution.",
+    "competences": [
+      2
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Administrer : Infrastructure Réseau Multi-sites",
+    "description": "Ce projet visait à simuler le déploiement de l'infrastructure informatique d'une organisation répartie sur plusieurs sites géographiques (Bâtiment A et Bâtiment B). Le sujet consistait à bâtir de zéro une architecture réseau robuste permettant à des serveurs et des postes de travail de communiquer de manière sécurisée et fluide malgré la distance. Il a fallu configurer les équipements d'interconnexion (routeurs Cisco, switchs), définir les plans d'adressage IP et déployer des services réseaux essentiels (comme le DHCP ou le Web) pour rendre le système opérationnel pour les utilisateurs finaux, tout en validant la connectivité par des tests techniques (Ping).",
+    "images": [
+      "Topologie réseau Cisco Packet Tracer (Routeurs, Switchs, PC)",
+      "Console de commande : Tests de Ping et connectivité"
+    ],
+    "skills": [
+      "AC23.02 : Utiliser des serveurs et services réseaux virtualisés",
+      "AC23.03 : Sécuriser les services et données d'un système"
+    ],
+    "difficulties": "La complexité résidait dans le routage correct entre les différents bâtiments et sous-réseaux pour garantir qu'aucune machine ne soit isolée, tout en maintenant une configuration cohérente sur l'ensemble du parc.",
+    "competences": [
+      3
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Gérer : Système de Données Clientèle (Lutin & Co)",
+    "description": "Au cœur du système d'information de l'entreprise 'Lutin & Co', ce projet portait sur la conception et l'exploitation de la base de données centrale. Le sujet était critique : structurer et stocker l'ensemble des informations vitales de l'entreprise, allant du catalogue produit aux commandes, en passant par les données sensibles des clients (identité, mots de passe). Il s'agissait de traduire des règles de gestion commerciales en un modèle de données relationnel optimisé (MCD), d'éviter toute redondance d'information, et d'assurer une sécurité maximale via des protocoles d'insertion de données stricts, garantissant ainsi la fiabilité du pilotage de l'entreprise.",
+    "images": [
+      "Modèle Conceptuel de Données (MCD) : Client, Commande, Produit",
+      "Schéma relationnel SQL et requêtes d'insertion"
+    ],
+    "skills": [
+      "AC24.01 : Optimiser les modèles de données",
+      "AC24.02 : Assurer la sécurité des données",
+      "AC24.03 : Restitution de données via programmation",
+      "AC24.04 : Manipuler des données hétérogènes"
+    ],
+    "difficulties": "Le défi majeur était de garantir l'intégrité et la sécurité des données personnelles (RGPD) tout en permettant des interactions fluides et rapides avec l'application web.",
+    "competences": [
+      4
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Conduire : Pilotage de Projet Agile (Scrum)",
+    "description": "Ce projet (S3.01) était une immersion dans la gestion de projet professionnelle, avec pour sujet le pilotage d'une équipe de 5 développeurs travaillant sur une solution IoT/Web complexe. L'enjeu n'était pas seulement technique, mais organisationnel : il fallait transformer les besoins exprimés par un client (le Product Owner) en tâches réalisables planifiées sur plusieurs semaines. En endossant des rôles spécifiques (Scrum Master, etc.), nous avons mis en place la méthode Agile Scrum, rythmant le projet par des réunions de planification, des revues de sprint et des ajustements constants pour livrer un produit fini dans les délais impartis.",
+    "images": [
+      "Ordre du jour de réunion de projet",
+      "Répartition des tâches et rôles (Scrum Master, Product Owner)"
+    ],
+    "skills": [
+      "AC25.01 : Gérer un projet informatique",
+      "AC25.02 : Organiser le travail d'équipe"
+    ],
+    "difficulties": "Coordonner les différentes parties du projet (IoT et Web) et maintenir la motivation et la cadence de l'équipe sur la durée malgré les imprévus techniques.",
+    "competences": [
+      5
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Collaborer : Dynamique d'équipe et Communication",
+    "description": "Dans le cadre du projet S3.01, ce module se concentrait sur la dimension humaine et collaborative du développement informatique. Le sujet traitait de la capacité à travailler efficacement au sein d'une équipe pluridisciplinaire composée de profils variés (Scrum Master, Product Owner, Développeurs PHP, Experts Base de Données). Il a fallu professionnaliser nos échanges : organiser des réunions formelles avec Ordres du Jour et Comptes Rendus, répartir équitablement la charge de travail, et mettre en place des processus de dialogue pour résoudre les conflits ou les blocages techniques, assurant ainsi la cohésion du groupe vers un objectif commun.",
+    "images": [
+      "Document Ordre du Jour (Date, Lieu, Acteurs)",
+      "Tableau de répartition des tâches par responsable"
+    ],
+    "skills": [
+      "AC26.01 : Comprendre la structure de l'informatique dans l'organisation",
+      "AC26.02 : Appliquer une démarche pour intégrer une équipe",
+      "AC26.03 : Mobiliser les compétences interpersonnelles",
+      "AC26.04 : Rendre compte de son activité professionnelle"
+    ],
+    "difficulties": "Trouver le bon équilibre entre travail individuel et collectif, et assurer une communication transparente pour que chaque membre de l'équipe ait le même niveau d'information.",
+    "competences": [
+      6
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Site Symfony – Gestion de Scolarité",
+    "description": "Développement d'une application web complète de gestion de scolarité avec le framework Symfony. Ce projet couvre la création d'une interface d'administration permettant de gérer les étudiants, les diplômes et les promotions. L'application repose sur une base de données relationnelle robuste et une architecture MVC structurée, garantissant la maintenabilité et l'évolutivité du code. Ce projet m'a permis de maîtriser le framework Symfony, la gestion des entités Doctrine, le système de routage et les formulaires, tout en appliquant les bonnes pratiques de développement web professionnel.",
+    "shortDescription": "Application web de gestion de scolarité développée avec le framework Symfony. Gestion des étudiants, diplômes et promotions.",
+    "images": [
+      "assets/images/projets/scolarite/home.png",
+      "assets/images/projets/scolarite/etudiants.png",
+      "assets/images/projets/scolarite/add-etudiant.png"
+    ],
+    "skills": [
+      "Développement web full-stack avec Symfony",
+      "Conception et gestion de base de données relationnelle",
+      "Architecture MVC et bonnes pratiques de développement",
+      "Gestion de projet et livrables"
+    ],
+    "difficulties": "La principale difficulté a été de prendre en main le framework Symfony et son écosystème (Doctrine, Twig, formulaires) tout en respectant les conventions et bonnes pratiques du framework pour produire un code propre et maintenable.",
+    "competences": [
+      1,
+      4
+    ],
+    "technologies": [
+      "Symfony",
+      "Doctrine",
+      "Twig"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Projets Tuteurés – Site PHP E-commerce",
+    "description": "Conception et développement d'un site e-commerce complet en PHP dans le cadre de la SAE du semestre 3 à l'IUT de Blagnac, au sein d'une équipe de 5 développeurs. Le projet simulait une commande réelle pour un client fictif, nécessitant la mise en place d'un catalogue produit avec barre de recherche intelligente et filtrage par catégories, un système complet de gestion de panier et de commandes, ainsi qu'un espace client avec création de compte et connexion sécurisée. Le développement a été organisé en 4 sprints selon la méthodologie Agile Scrum, avec des réunions hebdomadaires, des ordres du jour et comptes rendus formels. Le dernier sprint a ajouté des fonctionnalités avancées comme les avis produits, la FAQ et la gestion de points fidélité.",
+    "shortDescription": "Conception et développement d'un site e-commerce complet en PHP (catalogue, panier, commandes), organisé sur 4 sprints en méthode Agile Scrum.",
+    "images": [
+      "assets/images/projets/sae-s3/realiser1.png",
+      "assets/images/projets/sae-s3/realiser2.png",
+      "assets/images/projets/sae-s3/realiser4.png",
+      "assets/images/projets/sae-s3/bd-s3.png",
+      "assets/images/projets/sae-s3/github.png",
+      "assets/images/projets/sae-s3/odj.png"
+    ],
+    "skills": [
+      "Développement PHP front-end et back-end",
+      "Optimisation des performances et requêtes SQL",
+      "Administration serveur et déploiement",
+      "Gestion de base de données e-commerce",
+      "Méthodologie Agile Scrum en équipe de 5"
+    ],
+    "difficulties": "Coordonner le travail de 5 développeurs sur 4 sprints tout en maintenant la qualité du code et en respectant les délais. L'intégration des différentes fonctionnalités (panier, paiement, comptes clients) dans une architecture PHP cohérente a été un défi majeur.",
+    "competences": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "technologies": [
+      "PHP",
+      "MySQL"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Projet Tower Defense",
+    "description": "Développement d'un jeu de type Tower Defense en Java, réalisé en binôme. Le projet consistait à concevoir et implémenter un moteur de jeu complet incluant un système de vagues d'ennemis avec difficulté progressive, des tours défensives avec différentes caractéristiques (portée, dégâts, vitesse d'attaque), un algorithme de pathfinding pour le déplacement des ennemis sur la carte, ainsi qu'une interface graphique interactive pour le placement des tours et la gestion de la partie. L'accent a été mis sur l'optimisation des performances pour gérer un grand nombre d'entités simultanément et sur une architecture logicielle propre basée sur des design patterns (MVC, Strategy, Observer).",
+    "shortDescription": "Création en Java d'un jeu Tower Defense : moteur de jeu complet, système de vagues, tours, pathfinding et design patterns (MVC, Observer).",
+    "images": [
+      "assets/images/projets/tower-defense/game.png",
+      "assets/images/projets/tower-defense/github.png",
+      "assets/images/projets/tower-defense/test.png"
+    ],
+    "skills": [
+      "Algorithmes de pathfinding et optimisation",
+      "Développement d'un moteur de jeu en Java",
+      "Architecture logicielle et design patterns",
+      "Tests unitaires et validation"
+    ],
+    "difficulties": "L'optimisation des algorithmes de pathfinding et la gestion performante de nombreuses entités simultanées (ennemis, projectiles, tours) ont constitué les principaux défis techniques du projet.",
+    "competences": [
+      1,
+      2
+    ],
+    "technologies": [
+      "Java (BDD)"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Projets Tuteurés – Ajout d'articles multi-types",
+    "description": "Développement d'une fonctionnalité complète pour un site WordPress dans le cadre de la SAE du semestre 5, permettant la création et la gestion d'articles de différents types (texte, galerie, vidéo). Le projet a couvert l'ensemble du cycle de développement professionnel : analyse des besoins du client, rédaction d'une documentation utilisateur détaillée, conception et développement d'un plugin WordPress custom en PHP, intégration front-end responsive, tests fonctionnels approfondis et déploiement en production. Le tout a été réalisé dans un contexte de travail collaboratif avec gestion de versions Git et méthodologie de projet structurée.",
+    "shortDescription": "Développement complet d'un plugin WordPress sur mesure : création d'articles multi-types, analyse des besoins, tests et documentation technique.",
+    "images": [
+      "assets/images/projets/sae-s5/accueil.png",
+      "assets/images/projets/sae-s5/produit.png",
+      "assets/images/projets/sae-s5/produit-2.png",
+      "assets/images/projets/sae-s5/doc.png",
+      "assets/images/projets/sae-s5/moblier.png",
+      "assets/images/projets/sae-s5/github.png"
+    ],
+    "skills": [
+      "Développement de plugins WordPress sur mesure",
+      "Gestion de types de contenu personnalisés (CPT)",
+      "Intégration front-end et back-end WordPress",
+      "Rédaction de documentation utilisateur",
+      "Conduite de projet et collaboration"
+    ],
+    "difficulties": "Comprendre l'architecture interne de WordPress et son système de hooks pour développer un plugin robuste et compatible, tout en produisant une documentation utilisateur complète et professionnelle.",
+    "competences": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "technologies": [
+      "WordPress",
+      "MySQL",
+      "PHP"
+    ]
+  }
+]
