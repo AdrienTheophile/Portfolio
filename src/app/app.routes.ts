@@ -12,6 +12,7 @@ export const routes: Routes = [
   { path: 'accueil', component: AccueilComponent },
   { path: 'projets', component: ListProjetsComponent },
   { path: 'competences', component: CompetencesComponent },
+  { path: 'experiences', loadComponent: () => import('./experiences/experiences').then(m => m.Experiences) },
   { path: 'cv', component: MoncvComponent },
   { path: 'contact', component: ContactComponent },
 

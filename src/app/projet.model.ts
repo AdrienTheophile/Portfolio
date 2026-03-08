@@ -7,6 +7,7 @@ export interface Projet {
   skills: string[];
   difficulties: string;
   competences: number[];
+  technologies?: string[];
 }
 
 export interface ProjetCard {

@@ -131,11 +131,16 @@
     "competences": [
       1,
       4
+    ],
+    "technologies": [
+      "Symfony",
+      "Doctrine",
+      "Twig"
     ]
   },
   {
     "id": 8,
-    "title": "SAE S3 – Site PHP E-commerce",
+    "title": "Projets Tuteurés – Site PHP E-commerce",
     "description": "Conception et développement d'un site e-commerce complet en PHP dans le cadre de la SAE du semestre 3 à l'IUT de Blagnac, au sein d'une équipe de 5 développeurs. Le projet simulait une commande réelle pour un client fictif, nécessitant la mise en place d'un catalogue produit avec barre de recherche intelligente et filtrage par catégories, un système complet de gestion de panier et de commandes, ainsi qu'un espace client avec création de compte et connexion sécurisée. Le développement a été organisé en 4 sprints selon la méthodologie Agile Scrum, avec des réunions hebdomadaires, des ordres du jour et comptes rendus formels. Le dernier sprint a ajouté des fonctionnalités avancées comme les avis produits, la FAQ et la gestion de points fidélité.",
     "shortDescription": "Conception et développement d'un site e-commerce complet en PHP (catalogue, panier, commandes), organisé sur 4 sprints en méthode Agile Scrum.",
     "images": [
@@ -161,6 +166,10 @@
       4,
       5,
       6
+    ],
+    "technologies": [
+      "PHP",
+      "MySQL"
     ]
   },
   {
@@ -183,11 +192,14 @@
     "competences": [
       1,
       2
+    ],
+    "technologies": [
+      "Java (BDD)"
     ]
   },
   {
     "id": 10,
-    "title": "SAE S5 – Fonctionnalité WordPress : Ajout d'articles multi-types",
+    "title": "Projets Tuteurés – Ajout d'articles multi-types",
     "description": "Développement d'une fonctionnalité complète pour un site WordPress dans le cadre de la SAE du semestre 5, permettant la création et la gestion d'articles de différents types (texte, galerie, vidéo). Le projet a couvert l'ensemble du cycle de développement professionnel : analyse des besoins du client, rédaction d'une documentation utilisateur détaillée, conception et développement d'un plugin WordPress custom en PHP, intégration front-end responsive, tests fonctionnels approfondis et déploiement en production. Le tout a été réalisé dans un contexte de travail collaboratif avec gestion de versions Git et méthodologie de projet structurée.",
     "shortDescription": "Développement complet d'un plugin WordPress sur mesure : création d'articles multi-types, analyse des besoins, tests et documentation technique.",
     "images": [
@@ -213,6 +225,11 @@
       4,
       5,
       6
+    ],
+    "technologies": [
+      "WordPress",
+      "MySQL",
+      "PHP"
     ]
   }
 ]

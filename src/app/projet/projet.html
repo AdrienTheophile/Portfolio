@@ -72,6 +72,22 @@
                 </span>
               }
             </div>
+
+            @if (projet.technologies) {
+              <h5 class="fw-bold mt-5 mb-4 d-flex align-items-center">
+                <span class="icon-circle bg-info bg-opacity-10 text-info me-3" style="width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;">
+                  ⚡
+                </span>
+                Technologies utilisées
+              </h5>
+              <div class="d-flex flex-wrap gap-2">
+                @for (tech of projet.technologies; track tech) {
+                  <span class="badge bg-light text-dark border border-info px-3 py-2 rounded-pill shadow-sm">
+                    {{ tech }}
+                  </span>
+                }
+              </div>
+            }
           </div>
 
           <div class="col-md-6">

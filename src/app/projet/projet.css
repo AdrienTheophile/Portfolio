@@ -35,9 +35,9 @@
 .coverflow-item img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  background-color: #f8f9fa;
+  object-fit: contain; /* Empêche le zoom/crop des côtés */
+  object-position: center;
+  background-color: transparent;
   pointer-events: none; /* Empêche l'image 'fantôme' au drag */
 }
 
